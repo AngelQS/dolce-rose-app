@@ -5,7 +5,7 @@ export default function Hero() {
       <div
         className="absolute top-20 right-10 w-64 h-64 rounded-full opacity-20 animate-float"
         style={{
-          background: 'radial-gradient(circle, #FFB6D9 0%, transparent 70%)',
+          background: 'radial-gradient(circle, #7D1D2F 0%, transparent 70%)',
         }}
       />
       <div
@@ -18,7 +18,7 @@ export default function Hero() {
       <div
         className="absolute top-1/3 left-1/4 w-32 h-32 rounded-full opacity-10 animate-float"
         style={{
-          background: 'radial-gradient(circle, #FFB6D9 0%, transparent 70%)',
+          background: 'radial-gradient(circle, #7D1D2F 0%, transparent 70%)',
           animationDelay: '1s',
         }}
       />
@@ -32,7 +32,7 @@ export default function Hero() {
 
         {/* Main title */}
         <h1 className="animate-fade-in-up-delay-1 font-heading font-bold leading-tight mb-4">
-          <span className="block text-6xl sm:text-7xl md:text-8xl lg:text-9xl text-brand-pink">
+          <span className="block text-6xl sm:text-7xl md:text-8xl lg:text-9xl text-brand-burgundy">
             Dolce
           </span>
           <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-gold-gradient">
@@ -47,9 +47,9 @@ export default function Hero() {
 
         {/* Divider */}
         <div className="animate-fade-in-up-delay-2 flex items-center justify-center gap-4 my-6">
-          <div className="h-px w-16 bg-gradient-to-r from-transparent to-brand-pink" />
-          <span className="text-brand-pink text-xl">✿</span>
-          <div className="h-px w-16 bg-gradient-to-l from-transparent to-brand-pink" />
+          <div className="h-px w-16 bg-gradient-to-r from-transparent to-brand-burgundy" />
+          <span className="text-brand-burgundy text-xl">✿</span>
+          <div className="h-px w-16 bg-gradient-to-l from-transparent to-brand-burgundy" />
         </div>
 
         {/* Description */}
@@ -72,7 +72,7 @@ export default function Hero() {
       {/* Scroll indicator */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 opacity-50">
         <span className="font-body text-xs text-brand-dark tracking-widest uppercase">Descubrir</span>
-        <div className="w-px h-8 bg-gradient-to-b from-brand-pink to-transparent" />
+        <div className="w-px h-8 bg-gradient-to-b from-brand-burgundy to-transparent" />
       </div>
     </section>
   )

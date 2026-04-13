@@ -17,7 +17,7 @@ export default function Gallery() {
             ✦ Nuestra Galería
           </p>
           <h2 className="font-heading text-4xl md:text-5xl font-bold text-brand-dark mb-4">
-            Creaciones con <span className="text-brand-pink">Alma</span>
+            Creaciones con <span className="text-brand-burgundy">Alma</span>
           </h2>
           <div className="section-divider mx-auto mb-4" />
           <p className="font-body text-brand-dark/60 text-base max-w-lg mx-auto">
@@ -30,13 +30,13 @@ export default function Gallery() {
           {galleryItems.map((item) => (
             <div
               key={item.id}
-              className="group gallery-placeholder rounded-2xl aspect-[4/3] flex flex-col items-center justify-center relative overflow-hidden cursor-pointer hover:border-brand-pink transition-all duration-300 hover:shadow-lg"
+              className="group gallery-placeholder rounded-2xl aspect-[4/3] flex flex-col items-center justify-center relative overflow-hidden cursor-pointer hover:border-brand-burgundy transition-all duration-300 hover:shadow-lg"
             >
               {/* Hover overlay */}
-              <div className="absolute inset-0 bg-brand-pink/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+              <div className="absolute inset-0 bg-brand-burgundy/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
               {/* Tag */}
-              <span className="absolute top-3 left-3 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1 text-xs font-body font-semibold text-brand-pink border border-brand-pink-light">
+              <span className="absolute top-3 left-3 bg-white/80 backdrop-blur-sm rounded-full px-3 py-1 text-xs font-body font-semibold text-brand-burgundy border border-brand-burgundy-light">
                 {item.tag}
               </span>
 
@@ -51,7 +51,7 @@ export default function Gallery() {
 
               {/* Add photo indicator */}
               <div className="absolute bottom-3 right-3 opacity-40 group-hover:opacity-70 transition-opacity">
-                <svg className="w-5 h-5 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-5 h-5 text-brand-burgundy" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5}
                     d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />

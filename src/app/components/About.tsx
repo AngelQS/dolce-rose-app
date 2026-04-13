@@ -30,7 +30,7 @@ export default function About() {
             >
               <div className="text-center p-8">
                 <div className="text-6xl mb-4">🎂</div>
-                <p className="font-heading text-xl text-brand-pink font-semibold">Dolce Rosé</p>
+                <p className="font-heading text-xl text-brand-burgundy font-semibold">Dolce Rosé</p>
                 <p className="font-body text-sm text-brand-muted mt-1">Foto principal aquí</p>
               </div>
               {/* Decorative corner */}
@@ -39,13 +39,13 @@ export default function About() {
             </div>
 
             {/* Floating accent card */}
-            <div className="absolute -bottom-6 -right-4 md:-right-8 bg-white rounded-2xl shadow-xl p-4 md:p-5 border border-brand-pink-light max-w-40">
-              <p className="font-heading text-3xl font-bold text-brand-pink">+5</p>
+            <div className="absolute -bottom-6 -right-4 md:-right-8 bg-white rounded-2xl shadow-xl p-4 md:p-5 border border-brand-burgundy-light max-w-40">
+              <p className="font-heading text-3xl font-bold text-brand-burgundy">+5</p>
               <p className="font-body text-xs text-brand-muted leading-tight mt-1">años creando momentos dulces</p>
             </div>
 
             {/* Floating accent badge */}
-            <div className="absolute -top-4 -left-4 md:-left-6 bg-white rounded-2xl shadow-xl p-3 border border-brand-pink-light">
+            <div className="absolute -top-4 -left-4 md:-left-6 bg-white rounded-2xl shadow-xl p-3 border border-brand-burgundy-light">
               <p className="font-body text-xs text-brand-muted">Elaborado con</p>
               <p className="font-heading text-sm font-semibold text-brand-gold">Amor ✦</p>
             </div>
@@ -59,7 +59,7 @@ export default function About() {
 
             <h2 className="font-heading text-4xl md:text-5xl font-bold text-brand-dark mb-4 leading-tight">
               Endulzamos tus
-              <span className="text-brand-pink block">momentos especiales</span>
+              <span className="text-brand-burgundy block">momentos especiales</span>
             </h2>
 
             <div className="section-divider mb-6" />
@@ -81,7 +81,7 @@ export default function About() {
               {values.map((value) => (
                 <div
                   key={value.title}
-                  className="text-center p-4 rounded-2xl bg-brand-cream border border-brand-pink-light hover:border-brand-pink transition-colors duration-200"
+                  className="text-center p-4 rounded-2xl bg-brand-cream border border-brand-burgundy-light hover:border-brand-burgundy transition-colors duration-200"
                 >
                   <span className="text-3xl block mb-2">{value.icon}</span>
                   <h3 className="font-heading font-semibold text-brand-dark text-sm mb-1">{value.title}</h3>

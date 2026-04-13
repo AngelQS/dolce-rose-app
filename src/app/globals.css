@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-pink: #FFB6D9;
-  --color-brand-pink-light: #FFE4F0;
-  --color-brand-pink-dark: #F080B4;
+  --color-brand-burgundy: #7D1D2F;
+  --color-brand-burgundy-light: #F5E8EC;
+  --color-brand-burgundy-dark: #5A1220;
   --color-brand-gold: #D4AF37;
   --color-brand-gold-light: #F0D060;
   --color-brand-cream: #FFF8F5;
@@ -81,8 +81,8 @@ html {
     150deg,
     #ffffff 0%,
     #fff8f5 25%,
-    #ffe4f0 60%,
-    #ffb6d9 100%
+    #f5e8ec 60%,
+    #e8c8d0 100%
   );
 }
 
@@ -98,37 +98,37 @@ html {
 .section-divider {
   width: 60px;
   height: 3px;
-  background: linear-gradient(90deg, #FFB6D9, #D4AF37);
+  background: linear-gradient(90deg, #7D1D2F, #D4AF37);
   border-radius: 2px;
 }
 
 /* Gallery placeholder */
 .gallery-placeholder {
-  background: linear-gradient(135deg, #ffe4f0 0%, #fff0f8 100%);
-  border: 2px dashed #FFB6D9;
+  background: linear-gradient(135deg, #f5e8ec 0%, #faf2f4 100%);
+  border: 2px dashed #7D1D2F;
 }
 
 /* Testimonial card */
 .testimonial-card {
   background: linear-gradient(145deg, #ffffff 0%, #fff8f5 100%);
-  border: 1px solid #ffe4f0;
-  box-shadow: 0 4px 24px rgba(255, 182, 217, 0.15);
+  border: 1px solid #f5e8ec;
+  box-shadow: 0 4px 24px rgba(125, 29, 47, 0.10);
 }
 
 /* Button styles */
 .btn-primary {
-  background: linear-gradient(135deg, #FFB6D9 0%, #F080B4 100%);
+  background: linear-gradient(135deg, #7D1D2F 0%, #5A1220 100%);
   color: white;
   padding: 0.75rem 2rem;
   border-radius: 9999px;
   font-weight: 600;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 16px rgba(255, 182, 217, 0.4);
+  box-shadow: 0 4px 16px rgba(125, 29, 47, 0.35);
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(255, 182, 217, 0.6);
+  box-shadow: 0 6px 20px rgba(125, 29, 47, 0.5);
 }
 
 .btn-secondary {
@@ -160,7 +160,7 @@ html {
   left: 0;
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, #FFB6D9, #D4AF37);
+  background: linear-gradient(90deg, #7D1D2F, #D4AF37);
   transition: width 0.3s ease;
   border-radius: 2px;
 }

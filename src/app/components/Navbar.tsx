@@ -32,7 +32,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <a href="#inicio" className="flex items-center gap-1 group">
-            <span className="text-2xl md:text-3xl font-heading font-bold text-brand-pink group-hover:opacity-80 transition-opacity">
+            <span className="text-2xl md:text-3xl font-heading font-bold text-brand-burgundy group-hover:opacity-80 transition-opacity">
               Dolce
             </span>
             <span className="text-2xl md:text-3xl font-heading font-bold text-gold-gradient">
@@ -49,7 +49,7 @@ export default function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
-                className="nav-link text-sm text-brand-dark hover:text-brand-pink font-body"
+                className="nav-link text-sm text-brand-dark hover:text-brand-burgundy font-body"
               >
                 {link.label}
               </a>
@@ -65,7 +65,7 @@ export default function Navbar() {
 
           {/* Mobile hamburger */}
           <button
-            className="md:hidden p-2 text-brand-dark hover:text-brand-pink transition-colors"
+            className="md:hidden p-2 text-brand-dark hover:text-brand-burgundy transition-colors"
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
           >
@@ -87,13 +87,13 @@ export default function Navbar() {
             isOpen ? 'max-h-80 opacity-100' : 'max-h-0 opacity-0'
           }`}
         >
-          <div className="bg-white/95 backdrop-blur-md border-t border-brand-pink-light py-4 px-2">
+          <div className="bg-white/95 backdrop-blur-md border-t border-brand-burgundy-light py-4 px-2">
             <div className="flex flex-col gap-1">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
-                  className="py-2 px-3 rounded-lg text-brand-dark hover:text-brand-pink hover:bg-brand-pink-light transition-all font-body"
+                  className="py-2 px-3 rounded-lg text-brand-dark hover:text-brand-burgundy hover:bg-brand-burgundy-light transition-all font-body"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}

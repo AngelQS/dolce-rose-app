@@ -58,7 +58,7 @@ export default function Footer() {
       <div
         className="py-14 px-4 text-center relative overflow-hidden"
         style={{
-          background: 'linear-gradient(135deg, #FFB6D9 0%, #F080B4 50%, #D4AF37 100%)',
+          background: 'linear-gradient(135deg, #7D1D2F 0%, #5A1220 50%, #D4AF37 100%)',
         }}
       >
         <div className="relative z-10 max-w-2xl mx-auto">
@@ -70,10 +70,10 @@ export default function Footer() {
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
-              href="https://wa.me/51999999999"
+              href="https://wa.me/954760263"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white text-brand-pink-dark font-body font-semibold px-7 py-3 rounded-full hover:bg-brand-cream transition-colors duration-200"
+              className="bg-white text-brand-burgundy-dark font-body font-semibold px-7 py-3 rounded-full hover:bg-brand-cream transition-colors duration-200"
             >
               WhatsApp
             </a>
@@ -93,7 +93,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="mb-4">
-              <span className="font-heading text-2xl font-bold text-brand-pink">Dolce</span>
+              <span className="font-heading text-2xl font-bold text-brand-burgundy">Dolce</span>
               <span className="font-heading text-2xl font-bold text-brand-gold"> Rosé</span>
             </div>
             <p className="font-body text-white/50 text-sm leading-relaxed mb-5">
@@ -106,7 +106,7 @@ export default function Footer() {
                   key={social.name}
                   href={social.href}
                   aria-label={social.name}
-                  className="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-pink/60 flex items-center justify-center transition-colors duration-200 text-white/70 hover:text-white"
+                  className="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-burgundy/60 flex items-center justify-center transition-colors duration-200 text-white/70 hover:text-white"
                 >
                   {social.icon}
                 </a>
@@ -124,7 +124,7 @@ export default function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="font-body text-white/50 text-sm hover:text-brand-pink transition-colors duration-200"
+                    className="font-body text-white/50 text-sm hover:text-brand-burgundy transition-colors duration-200"
                   >
                     {link.label}
                   </a>
@@ -155,20 +155,20 @@ export default function Footer() {
             </h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-2">
-                <svg className="w-4 h-4 text-brand-pink mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 text-brand-burgundy mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
                 <span className="font-body text-white/50 text-sm">Lima, Perú</span>
               </li>
               <li className="flex items-start gap-2">
-                <svg className="w-4 h-4 text-brand-pink mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 text-brand-burgundy mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                 </svg>
                 <span className="font-body text-white/50 text-sm">+51 999 999 999</span>
               </li>
               <li className="flex items-start gap-2">
-                <svg className="w-4 h-4 text-brand-pink mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-4 h-4 text-brand-burgundy mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
                 <span className="font-body text-white/50 text-sm">hola@dolcerose.pe</span>
@@ -183,7 +183,7 @@ export default function Footer() {
             © {new Date().getFullYear()} Dolce Rosé. Todos los derechos reservados.
           </p>
           <p className="font-body text-white/30 text-xs">
-            Hecho con <span className="text-brand-pink">♥</span> en Perú
+            Hecho con <span className="text-brand-burgundy">♥</span> en Perú
           </p>
         </div>
       </div>

@@ -47,7 +47,7 @@ export default function Testimonials() {
       <div
         className="absolute top-0 left-0 right-0 h-full opacity-[0.03]"
         style={{
-          backgroundImage: `radial-gradient(circle at 20% 20%, #FFB6D9 0%, transparent 50%),
+          backgroundImage: `radial-gradient(circle at 20% 20%, #7D1D2F 0%, transparent 50%),
                             radial-gradient(circle at 80% 80%, #D4AF37 0%, transparent 50%)`,
         }}
       />
@@ -59,7 +59,7 @@ export default function Testimonials() {
             ✦ Testimonios
           </p>
           <h2 className="font-heading text-4xl md:text-5xl font-bold text-brand-dark mb-4">
-            Lo que dicen <span className="text-brand-pink">nuestros clientes</span>
+            Lo que dicen <span className="text-brand-burgundy">nuestros clientes</span>
           </h2>
           <div className="section-divider mx-auto" />
         </div>
@@ -73,15 +73,15 @@ export default function Testimonials() {
 
               {/* Quote */}
               <div className="mt-4 mb-6 flex-1">
-                <span className="font-heading text-4xl text-brand-pink/30 leading-none block -mb-2">"</span>
+                <span className="font-heading text-4xl text-brand-burgundy/30 leading-none block -mb-2">&ldquo;</span>
                 <p className="font-body text-brand-dark/70 text-sm md:text-base leading-relaxed">
                   {t.content}
                 </p>
               </div>
 
               {/* Author */}
-              <div className="flex items-center gap-3 pt-4 border-t border-brand-pink-light">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-brand-pink to-brand-pink-dark flex items-center justify-center text-white font-heading font-bold text-sm flex-shrink-0">
+              <div className="flex items-center gap-3 pt-4 border-t border-brand-burgundy-light">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-brand-burgundy to-brand-burgundy-dark flex items-center justify-center text-white font-heading font-bold text-sm flex-shrink-0">
                   {t.initial}
                 </div>
                 <div>
